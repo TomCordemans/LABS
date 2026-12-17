@@ -10,9 +10,9 @@ This course introduces you to the fundamental skills needed to use Wireshark eff
 
 Wireshark is an application known as a "packet sniffer" and "protocol analyzer," designed to capture and analyze data on a network. It is a the successor of the once widely used Ethereal. The functionality of Wireshark is somewhat similar to the [tcpdump](https://www.tcpdump.org/) tool, but it provides a GUI and additional functionality for sorting, filtering and visualising data.   
 
-The figure below shows the main window of Wireshark with the differtent toolbars and panes.   
+The figure below shows the main window of Wireshark with the differtent bars and panes.   
 
-![Success](./assets/main.png)
+![Success](./assets/mainV5.png)
 
 Wireshark enables users to monitor data transmitted over a network by setting the network card to promiscuous mode. This mode allows the network card to process all incoming frames, not just those specifically addressed to it.  
 
